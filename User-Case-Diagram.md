@@ -9,4 +9,5 @@ Manage access: The admin can decide who sees what since you still want to keep i
 Link data source: The admin links the data to many different systems like calendar, outlook emails, meetings and other stuff and the admin then controls who can see it.
 
 ![alt](url)
-<img width="1052" height="628" alt="cs321_user_case_diagram" src="https://github.com/user-attachments/assets/a72de128-1e34-4f56-b23d-3f8e291fcac7" />
+<img width="767" height="671" alt="Use Case Diagram" src="https://github.com/user-attachments/assets/594b18b9-9397-4e9e-953b-6a412f83ee24" />
+
