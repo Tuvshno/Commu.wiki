@@ -14,3 +14,9 @@ We also separated Commu from the external sources. GitHub, Slack, and Emails pro
 We added Developers, Managers, and Clients as actors to show where the information in those sources can come from. Developers mostly use GitHub and Slack, managers can use GitHub, Slack, and email, and clients can communicate through email.
 
 Overall, the new diagram better shows how Commu connects information from different sources and gives the user one place to view and interact with that information.
+
+<img
+  src="https://github.com/user-attachments/assets/75706d6c-70a5-48b1-8b6c-ad96328cb849"
+  alt="Commu Use Case Diagram"
+  width="900"
+/>
