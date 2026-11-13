@@ -21,8 +21,8 @@
 
 <img width="2190" height="660" alt="IMG_3124" src="https://github.com/user-attachments/assets/f20123cd-4c80-42d9-bcdf-e6c34acbcf71" />
 <img width="2469" height="606" alt="IMG_3123" src="https://github.com/user-attachments/assets/ca763588-b99c-425e-9707-727e37c9a07d" />
-<img width="762" height="1068" alt="IMG_3126" src="https://github.com/user-attachments/assets/5b706329-10dc-4dfe-8aee-b85a0bc18ef2" />
-<img width="722" height="966" alt="IMG_3125" src="https://github.com/user-attachments/assets/ea4e08a7-c7ec-449f-b4ea-2d280b55228d" />
+<img width="462" height="666" alt="IMG_3126" src="https://github.com/user-attachments/assets/5b706329-10dc-4dfe-8aee-b85a0bc18ef2" />
+<img width="462" height="666" alt="IMG_3125" src="https://github.com/user-attachments/assets/ea4e08a7-c7ec-449f-b4ea-2d280b55228d" />
 
 ## View Summary Diagrams
 
