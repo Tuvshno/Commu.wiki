@@ -2,8 +2,9 @@
 
 <img width="1590" height="810" alt="image" src="https://github.com/user-attachments/assets/45ecbd85-98a3-4de5-b24e-5b2f89204182" />
 
-<img width="2720" height="2560" alt="action_decision_sequence_diagram" src="https://github.com/user-attachments/assets/45ed541c-24ec-49ac-aac5-eb928ab4eecb" />
-<img width="2720" height="1240" alt="actions_conceptual_class_diagram" src="https://github.com/user-attachments/assets/c8425573-01eb-41d8-bebd-0247f51a59af" />
-<img width="2720" height="3126" alt="actions_detailed_class_diagram" src="https://github.com/user-attachments/assets/a39b1b09-de3a-451e-9920-10109236dc5c" />
-<img width="2720" height="2864" alt="action_load_saved_decision_sequence" src="https://github.com/user-attachments/assets/9ac152f4-da92-4039-a093-2dcc1288db13" />
 
+
+<img width="3142" height="5093" alt="actions_load_suggestions_and_decisions_sequence_dark" src="https://github.com/user-attachments/assets/933172b8-85b7-4d72-858f-6bcc1454d3ba" />
+<img width="2760" height="3720" alt="actions_detailed_class_diagram_dark" src="https://github.com/user-attachments/assets/c65ca5e6-eed1-43e0-a845-94c3d6b61101" />
+<img width="2760" height="1320" alt="actions_conceptual_class_diagram_dark" src="https://github.com/user-attachments/assets/7a990e4e-2cda-47aa-91fa-e80ff9285d63" />
+<img width="2760" height="3120" alt="suggested_action_decision_sequence_dark" src="https://github.com/user-attachments/assets/a488ee17-6369-41a9-b335-a96ea363ad48" />
