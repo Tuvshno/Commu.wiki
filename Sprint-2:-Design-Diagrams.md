@@ -11,7 +11,7 @@
 
 ## View Notifications
 <img width="929" height="638" alt="image" src="https://github.com/user-attachments/assets/add7e612-a7c0-4542-8931-39b26e2c8471" />
-<img width="925" height="610" alt="image" src="https://github.com/user-attachments/assets/421d46f5-04ec-4f08-8823-885081d3cde3" />
+<img width="930" height="572" alt="image" src="https://github.com/user-attachments/assets/4ddf181d-86e8-4f50-8554-38717a28626f" />
 <img width="928" height="842" alt="image" src="https://github.com/user-attachments/assets/224074b7-c925-4079-aab8-5cc48273108d" />
 <img width="921" height="630" alt="image" src="https://github.com/user-attachments/assets/fcc53dee-cfa2-4894-b11f-4cd99998e539" />
 
