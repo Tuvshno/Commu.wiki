@@ -1,6 +1,7 @@
 ## Issues Design Diagram
 
 <img width="1000" height="610" alt="image" src="https://github.com/user-attachments/assets/45ecbd85-98a3-4de5-b24e-5b2f89204182" />
+<img width="1157" height="479" alt="image" src="https://github.com/user-attachments/assets/427f95b3-62e9-4487-90fa-8c472d19665c" />
 
 
 ## Actions Diagrams
