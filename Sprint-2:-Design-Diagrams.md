@@ -15,8 +15,11 @@
 <img width="928" height="842" alt="image" src="https://github.com/user-attachments/assets/224074b7-c925-4079-aab8-5cc48273108d" />
 <img width="921" height="630" alt="image" src="https://github.com/user-attachments/assets/fcc53dee-cfa2-4894-b11f-4cd99998e539" />
 
-
-
 ## Question Diagrams
 
 ## View Summary Diagrams
+
+<img width="1191" height="762" alt="summary-dashboard-sequence" src="https://github.com/user-attachments/assets/3537361d-7005-4f29-ad22-26ff60760f57" />
+<img width="606" height="821" alt="summary-detailed" src="https://github.com/user-attachments/assets/442d7eeb-3c5a-4dcc-bdb4-725be0522418" />
+<img width="992" height="790" alt="summary-detail-sequence" src="https://github.com/user-attachments/assets/587aa6d3-b8ca-4e99-992f-f8a30f6c87ed" />
+<img width="287" height="710" alt="summary-conceptual" src="https://github.com/user-attachments/assets/e7b3be17-5297-4d88-89b7-d4875eae8f94" />
